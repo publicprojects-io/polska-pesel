@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PolskaPesel", "src\PublicProjects.PolskaPesel\PublicProjects.PolskaPesel.csproj", "{34D6A38C-9612-51E9-894A-3BFAFF1E6220}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PolskaPesel.Tests", "tests\PublicProjects.PolskaPesel.Tests\PublicProjects.PolskaPesel.Tests.csproj", "{05B0F738-5A77-5C2C-9DD2-ECB72DF4280B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34D6A38C-9612-51E9-894A-3BFAFF1E6220}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34D6A38C-9612-51E9-894A-3BFAFF1E6220}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34D6A38C-9612-51E9-894A-3BFAFF1E6220}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34D6A38C-9612-51E9-894A-3BFAFF1E6220}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05B0F738-5A77-5C2C-9DD2-ECB72DF4280B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05B0F738-5A77-5C2C-9DD2-ECB72DF4280B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05B0F738-5A77-5C2C-9DD2-ECB72DF4280B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05B0F738-5A77-5C2C-9DD2-ECB72DF4280B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {628B6EEE-E64C-5D77-B77D-6C3792DB9F1B}
+	EndGlobalSection
+EndGlobal

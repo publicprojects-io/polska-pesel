@@ -1,0 +1,16 @@
+.{
+    .name = .polska_pesel,
+    .version = "0.1.0",
+    .fingerprint = 0x3ccdfc73d3d415ef, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}
