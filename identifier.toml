@@ -1,0 +1,33 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "polska-pesel"
+crate = "polska-pesel"
+owner_team = "publicprojects-io/polska-pesel-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["44051401359", "ok"],
+    ["44051401358", "checksum"],
+    ["44131401359", "date"],
+    ["4405140135", "length"],
+    ["4405140135a", "characters"],
+]
+
+[country]
+name = "Polska"
+name_en = "Poland"
+iso = "PL"
+
+[identifier]
+name = "PESEL (Powszechny Elektroniczny System Ewidencji Ludności)"
+name_en = "National Identification Number (PESEL)"
+reference_title = "PESEL"
+reference_url = "https://en.wikipedia.org/wiki/PESEL"
+description = "Eleven numeric digits in the form YYMMDDSSSSC: the date of birth (with month offset +20 for the 2000s, +40 for the 2100s, +60 for the 2200s, −20 for the 1800s), four serial digits (the penultimate digit encodes sex — odd male, even female), and a weighted Modulus-10 check digit. The PESEL is assigned shortly after birth and is permanent."
+where_found = "Polish ID card (dowód osobisty), passport, driving licence, birth certificate, and the obywatel.gov.pl portal."
+format = "11 numeric digits; assigned shortly after birth and unchanged for life."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validatePolskaPesel"

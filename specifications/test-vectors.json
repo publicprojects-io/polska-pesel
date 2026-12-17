@@ -1,0 +1,81 @@
+{
+  "identifier": "polska-pesel",
+  "crate": "polska-pesel",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "44051401359",
+      "expected": "Ok",
+      "compact": "44051401359"
+    },
+    {
+      "id": "TV-2",
+      "input": "44051401358",
+      "expected": "Checksum",
+      "compact": "44051401358"
+    },
+    {
+      "id": "TV-3",
+      "input": "44131401359",
+      "expected": "Date",
+      "compact": "44131401359"
+    },
+    {
+      "id": "TV-4",
+      "input": "4405140135",
+      "expected": "Length",
+      "compact": "4405140135"
+    },
+    {
+      "id": "TV-5",
+      "input": "4405140135a",
+      "expected": "Characters",
+      "compact": "4405140135a"
+    },
+    {
+      "id": "TV-6",
+      "input": "99810100006",
+      "expected": "Ok",
+      "compact": "99810100006"
+    },
+    {
+      "id": "TV-7",
+      "input": "00222900009",
+      "expected": "Ok",
+      "compact": "00222900009"
+    },
+    {
+      "id": "TV-8",
+      "input": "00610100006",
+      "expected": "Ok",
+      "compact": "00610100006"
+    },
+    {
+      "id": "TV-9",
+      "input": "00422900009",
+      "expected": "Date",
+      "compact": "00422900009"
+    },
+    {
+      "id": "TV-10",
+      "input": "§4051401359",
+      "expected": "Characters",
+      "compact": "§4051401359"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "44051401359",
+      "compact": "44051401359"
+    }
+  ]
+}

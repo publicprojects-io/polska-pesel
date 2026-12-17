@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/polska-pesel-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/polska-pesel-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/polska-pesel-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [PESEL](https://en.wikipedia.org/wiki/PESEL)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`polska-pesel-c`](polska-pesel-c/) | [README](polska-pesel-c/README.md) | [spec](polska-pesel-c/spec/index.md) |
-| C++ | [`polska-pesel-cpp`](polska-pesel-cpp/) | [README](polska-pesel-cpp/README.md) | [spec](polska-pesel-cpp/spec/index.md) |
-| C# | [`polska-pesel-csharp`](polska-pesel-csharp/) | [README](polska-pesel-csharp/README.md) | [spec](polska-pesel-csharp/spec/index.md) |
-| Elixir | [`polska-pesel-elixir`](polska-pesel-elixir/) | [README](polska-pesel-elixir/README.md) | [spec](polska-pesel-elixir/spec/index.md) |
-| Go | [`polska-pesel-go`](polska-pesel-go/) | [README](polska-pesel-go/README.md) | [spec](polska-pesel-go/spec/index.md) |
-| Java | [`polska-pesel-java`](polska-pesel-java/) | [README](polska-pesel-java/README.md) | [spec](polska-pesel-java/spec/index.md) |
-| JavaScript | [`polska-pesel-javascript`](polska-pesel-javascript/) | [README](polska-pesel-javascript/README.md) | [spec](polska-pesel-javascript/spec/index.md) |
-| Kotlin | [`polska-pesel-kotlin`](polska-pesel-kotlin/) | [README](polska-pesel-kotlin/README.md) | [spec](polska-pesel-kotlin/spec/index.md) |
-| PHP | [`polska-pesel-php`](polska-pesel-php/) | [README](polska-pesel-php/README.md) | [spec](polska-pesel-php/spec/index.md) |
-| Python | [`polska-pesel-python`](polska-pesel-python/) | [README](polska-pesel-python/README.md) | [spec](polska-pesel-python/spec/index.md) |
-| Ruby | [`polska-pesel-ruby`](polska-pesel-ruby/) | [README](polska-pesel-ruby/README.md) | [spec](polska-pesel-ruby/spec/index.md) |
-| Rust | [`polska-pesel-rust`](polska-pesel-rust/) | [README](polska-pesel-rust/README.md) | [spec](polska-pesel-rust/spec/index.md) |
-| Swift | [`polska-pesel-swift`](polska-pesel-swift/) | [README](polska-pesel-swift/README.md) | [spec](polska-pesel-swift/spec/index.md) |
-| TypeScript | [`polska-pesel-typescript`](polska-pesel-typescript/) | [README](polska-pesel-typescript/README.md) | [spec](polska-pesel-typescript/spec/index.md) |
-| Zig | [`polska-pesel-zig`](polska-pesel-zig/) | [README](polska-pesel-zig/README.md) | [spec](polska-pesel-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/polska-pesel`](https://github.com/publicprojects-io/polska-pesel),
+administered by the `publicprojects-io/polska-pesel-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
