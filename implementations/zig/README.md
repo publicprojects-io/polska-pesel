@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `polska_pesel`:
 
 ```sh
-zig fetch --save=polska_pesel https://github.com/publicprojects-io/polska-pesel/releases/download/implementations/zig/v0.1.0/polska-pesel-with-zig-0.1.0.tar.gz
+zig fetch --save=polska_pesel https://github.com/publicprojects-io/polska-pesel/releases/download/implementations/zig/v0.1.1/polska-pesel-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

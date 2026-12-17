@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identification Number (PESEL) (Poland)"
 identifier: polska-pesel
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -224,5 +224,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `polska-pesel` of `generator/defs/polska-pesel/defs/rust.rs` in the Rust
+The reference implementation is section `polska-pesel` of `polska-pesel/defs/rust.rs` in the Rust
 generator, emitted as the crate [`polska-pesel`](https://github.com/publicprojects-io/polska-pesel/tree/main/implementations/rust).

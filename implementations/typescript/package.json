@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/polska-pesel-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the National Identification Number (PESEL) of Poland: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

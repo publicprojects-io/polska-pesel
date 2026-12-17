@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identification Number (PESEL) (Poland)"
 identifier: polska-pesel
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identification Number (PESEL) — PESEL (Powszechny Elektroniczny System Ewidencji Ludności) |
 | Country | Poland (Polska), ISO 3166 code `PL` |
 | Slug | `polska-pesel` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`polska-pesel`](https://github.com/publicprojects-io/polska-pesel/tree/main/implementations/rust) (Rust) |
 
